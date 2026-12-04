@@ -68,5 +68,28 @@ namespace Greenhouse
                 return _sensors[index];
             }
         }
+
+        // Перегрузка 1: поиск по названию
+        public BaseSensor? FindSensor(string name)
+        {
+            foreach (var sensor in _sensors)
+            {
+                if (sensor.Name == name)
+                    return sensor;
+            }
+            return null;
+        }
+
+        // Перегрузка 2: поиск по инвентарному номеру
+        public BaseSensor? FindSensor(int inventoryNumber)
+        {
+            foreach (var sensor in _sensors)
+            {
+                if (sensor.InventoryNumber == inventoryNumber)
+                    return sensor;
+            }
+            return null;
+        }
+
     }
 }
