@@ -44,5 +44,12 @@ namespace Greenhouse
             Console.WriteLine($"[Тариф] К плану успешно привязан {sensor.Name}");
 
         public double CalculateCost(int cnt) => cnt <= 0 ? 0.0 : _priceUnit * cnt;
+
+        // Доступен всем классам внутри текущей сборки (проекта), но скрыт снаружи
+        internal string GetInternalAuditInfo()
+        {
+            return $"[Внутренний аудит тарифа] \"{Name}\" | Ставка: {PriceUnit} руб.";
+        }
+
     }
 }

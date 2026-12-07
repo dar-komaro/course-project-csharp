@@ -8,7 +8,7 @@ namespace Greenhouse
         public static int NextInventoryNumber() => ++_lastNumber;
 
         private int _battery;
-        private Tariff _tariff;
+        private Tariff _tariff = null!;
         private IMeasurementStrategy _strategy = new StandardMode();
 
         public string Name { get; init; }
