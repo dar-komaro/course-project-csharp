@@ -7,6 +7,22 @@ namespace Greenhouse
         private readonly BaseSensor[] _sensors;
         private double _temperature;
         public string Title {  get; init; }
+        private readonly int _criticalBatteryThreshold = 96;
+
+        // Свойство-делегат для динамической смены реакции на низкий заряд (аналог std::function в поле)
+        public Action<BaseSensor> AlertHandler { get; set; } = sensor =>
+        {
+            Console.WriteLine($"[Штатное уведомление] Датчик \"{sensor.Name}\" требует внимания (заряд {sensor.Battery}%).");
+        };
+
+        // Метод с захватом 'this' в лямбде
+        public void CheckSensorsWithThisCapture()
+        {
+            foreach (var sensor in _sensors.Where(s => s.Battery < _criticalBatteryThreshold))
+            {
+                AlertHandler(sensor);
+            }
+        }
 
         public Greenhouse(string title, double startTemperature, Tariff tariff)
         {
