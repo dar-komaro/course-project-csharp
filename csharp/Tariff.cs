@@ -1,55 +1,36 @@
-﻿using System;
-namespace Greenhouse
+﻿#nullable enable
+
+namespace GreenhouseSystem;
+
+public sealed class Tariff
 {
-    public class Tariff
+    public double SensorPollPrice { get; }
+    public double WaterPricePerLiter { get; }
+    public double ElectricityPricePerKwh { get; }
+    public double FertilizerPricePerKg { get; }
+
+    public Tariff(
+        double sensorPollPrice,
+        double waterPricePerLiter,
+        double electricityPricePerKwh,
+        double fertilizerPricePerKg)
     {
-        private double _priceUnit;
-
-        public string Name { get; init; }
-
-        public double PriceUnit
+        if (sensorPollPrice < 0.0 || waterPricePerLiter < 0.0 ||
+            electricityPricePerKwh < 0.0 || fertilizerPricePerKg < 0.0)
         {
-            get => _priceUnit;
-            private set
-            {
-                if (value < 0.0)
-                {
-                    throw new ArgumentOutOfRangeException(nameof(value), "Отрицательная цена не допустима!");
-                }
-                _priceUnit = value;
-            }
+            throw new GreenhouseException("Ставки тарифа не могут быть отрицательными.");
         }
 
-        public void UpdatePrice(double newPrice)
-        {
-            if (newPrice < 0.0)
-            {
-                throw new ArgumentOutOfRangeException(nameof(newPrice), "Отрицательная цена не допустима!");
-            }
-            PriceUnit = newPrice;
-        }
-
-        public Tariff(string name, double priceUnit)
-        {
-            if (string.IsNullOrWhiteSpace(name))
-                throw new ArgumentException("Название тарифа не может быть пустым");
-            Name = name;
-            PriceUnit = priceUnit;
-            Console.WriteLine($"[+Tariff] Тариф \"{Name}\" создан.");
-        }
-
-        public override string ToString() => $"Тариф: {Name}, Стоимость кВт*ч: {PriceUnit} руб.";
-
-        public void LogSensorRegistration(BaseSensor sensor) =>
-            Console.WriteLine($"[Тариф] К плану успешно привязан {sensor.Name}");
-
-        public double CalculateCost(int cnt) => cnt <= 0 ? 0.0 : _priceUnit * cnt;
-
-        // Доступен всем классам внутри текущей сборки (проекта), но скрыт снаружи
-        internal string GetInternalAuditInfo()
-        {
-            return $"[Внутренний аудит тарифа] \"{Name}\" | Ставка: {PriceUnit} руб.";
-        }
-
+        SensorPollPrice = sensorPollPrice;
+        WaterPricePerLiter = waterPricePerLiter;
+        ElectricityPricePerKwh = electricityPricePerKwh;
+        FertilizerPricePerKg = fertilizerPricePerKg;
     }
+
+    public double CalculatePollCost() => SensorPollPrice;
+
+    public double CalculateWorkCost(double waterLiters, double energyKwh, double fertilizerKg) =>
+        (waterLiters * WaterPricePerLiter) +
+        (energyKwh * ElectricityPricePerKwh) +
+        (fertilizerKg * FertilizerPricePerKg);
 }

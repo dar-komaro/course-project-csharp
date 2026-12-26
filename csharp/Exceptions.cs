@@ -1,24 +1,35 @@
-﻿using System;
+﻿#nullable enable
 
-namespace Greenhouse
+namespace GreenhouseSystem;
+
+public class GreenhouseException : Exception
 {
-    // Базовый класс исключений 
-    public class GreenhouseException : Exception
+    public GreenhouseException(string message)
+        : base(message)
     {
-        public GreenhouseException(string message) : base(message) { }
     }
+}
 
-    // Недостаточно заряда батареи
-    public class LowBatteryException : GreenhouseException
+public sealed class LowBatteryException : GreenhouseException
+{
+    public LowBatteryException(string message)
+        : base(message)
     {
-        public LowBatteryException(string sensorName, int currentBattery)
-            : base($"Недостаточно заряда на датчике \"{sensorName}\" (осталось {currentBattery}%)") { }
     }
+}
 
-    //Некорректная поправка калибровки
-    public class InvalidCalibrationException : GreenhouseException
+public sealed class EmptyTankException : GreenhouseException
+{
+    public EmptyTankException(string message)
+        : base(message)
     {
-        public InvalidCalibrationException(string sensorName, double offset)
-            : base($"Недопустимое смещение калибровки ({offset}) для датчика \"{sensorName}\"") { }
+    }
+}
+
+public sealed class HarvestNotReadyException : GreenhouseException
+{
+    public HarvestNotReadyException(string message)
+        : base(message)
+    {
     }
 }
