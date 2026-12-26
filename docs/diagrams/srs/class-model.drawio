@@ -355,207 +355,230 @@
           <mxGeometry height="30" width="60" x="-894" y="302" as="geometry" />
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-304" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=3;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="Датчик" vertex="1">
-          <mxGeometry height="171" width="243" x="-2342" y="60" as="geometry" />
+          <mxGeometry height="269" width="277" x="-2412.09" y="57.75" as="geometry" />
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-305" parent="-v_oiH6omAK8SZd745sM-304" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="# зарядБатареи: double" vertex="1">
-          <mxGeometry height="26" width="243" y="26" as="geometry" />
+          <mxGeometry height="26" width="277" y="26" as="geometry" />
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-306" parent="-v_oiH6omAK8SZd745sM-304" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="- название: string {readOnly}" vertex="1">
-          <mxGeometry height="26" width="243" y="52" as="geometry" />
+          <mxGeometry height="26" width="277" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-3" parent="-v_oiH6omAK8SZd745sM-304" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="- инвНомер: int {readOnly}" vertex="1">
+          <mxGeometry height="26" width="277" y="78" as="geometry" />
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-307" parent="-v_oiH6omAK8SZd745sM-304" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="243" y="78" as="geometry" />
+          <mxGeometry height="8" width="277" y="104" as="geometry" />
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-308" parent="-v_oiH6omAK8SZd745sM-304" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fontStyle=2" value="+ СчитатьПоказание(климат: Микроклимат): double&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="49" width="243" y="86" as="geometry" />
+          <mxGeometry height="49" width="277" y="112" as="geometry" />
         </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-309" parent="-v_oiH6omAK8SZd745sM-304" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="+ ЗаменитьБатарею(): void" vertex="1">
-          <mxGeometry height="36" width="243" y="135" as="geometry" />
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-4" parent="-v_oiH6omAK8SZd745sM-304" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="+ ЗаменитьБатарею(): void" vertex="1">
+          <mxGeometry height="36" width="277" y="161" as="geometry" />
+        </mxCell>
+        <mxCell id="-v_oiH6omAK8SZd745sM-309" parent="-v_oiH6omAK8SZd745sM-304" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fontStyle=2" value="# СчитатьСыроеЗначение(климат: Микроклимат): double" vertex="1">
+          <mxGeometry height="36" width="277" y="197" as="geometry" />
+        </mxCell>
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-5" parent="-v_oiH6omAK8SZd745sM-304" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fontStyle=2" value="# ОбновитьПараметрКлимата(климат: Микроклимат, значение: double): void" vertex="1">
+          <mxGeometry height="36" width="277" y="233" as="geometry" />
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-310" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="ДатчикТемпературы" vertex="1">
-          <mxGeometry height="83" width="243" x="-2481" y="304.5" as="geometry" />
+          <mxGeometry height="132" width="255" x="-2461" y="418" as="geometry" />
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-312" parent="-v_oiH6omAK8SZd745sM-310" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="243" y="26" as="geometry" />
+          <mxGeometry height="8" width="255" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-313" parent="-v_oiH6omAK8SZd745sM-310" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="+ СчитатьПоказание(климат: Микроклимат): double&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="49" width="243" y="34" as="geometry" />
+        <mxCell id="-v_oiH6omAK8SZd745sM-313" parent="-v_oiH6omAK8SZd745sM-310" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="# СчитатьСыроеЗначение(климат: Микроклимат): double&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="49" width="255" y="34" as="geometry" />
         </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-314" edge="1" parent="1" source="-v_oiH6omAK8SZd745sM-315" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;">
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-6" parent="-v_oiH6omAK8SZd745sM-310" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="# ОбновитьПараметрКлимата(климат: Микроклимат, значение: double): void&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="49" width="255" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="-v_oiH6omAK8SZd745sM-314" edge="1" parent="1" source="pCvSi2Xtc0-uBFklCtuR-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-2359.4682080924854" y="611.4104046242774" as="targetPoint" />
+            <mxPoint x="-2335.59" y="821.5000000000002" as="sourcePoint" />
+            <mxPoint x="-2335.5582080924855" y="790.4104046242774" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-315" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="ДатчикВлажности" vertex="1">
-          <mxGeometry height="83" width="243" x="-2481" y="642.5" as="geometry" />
-        </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-317" parent="-v_oiH6omAK8SZd745sM-315" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="243" y="26" as="geometry" />
-        </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-318" parent="-v_oiH6omAK8SZd745sM-315" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="+ СчитатьПоказание(климат: Микроклимат): double&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="49" width="243" y="34" as="geometry" />
-        </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-319" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="ДатчикОсвещенности" vertex="1">
-          <mxGeometry height="83" width="243" x="-2481" y="466.5" as="geometry" />
+          <mxGeometry height="132" width="243" x="-2455" y="601.9" as="geometry" />
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-321" parent="-v_oiH6omAK8SZd745sM-319" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="8" width="243" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-322" parent="-v_oiH6omAK8SZd745sM-319" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="+ СчитатьПоказание(климат: Микроклимат): double&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-7" parent="-v_oiH6omAK8SZd745sM-319" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="# СчитатьСыроеЗначение(климат: Микроклимат): double&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="49" width="243" y="34" as="geometry" />
         </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-323" edge="1" parent="1" source="-v_oiH6omAK8SZd745sM-324" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=0;endSize=7;curved=0;" target="-v_oiH6omAK8SZd745sM-304">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-8" parent="-v_oiH6omAK8SZd745sM-319" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="# ОбновитьПараметрКлимата(климат: Микроклимат, значение: double): void&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="49" width="243" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="-v_oiH6omAK8SZd745sM-323" edge="1" parent="1" source="pCvSi2Xtc0-uBFklCtuR-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=0;endSize=7;curved=0;" target="-v_oiH6omAK8SZd745sM-304">
+          <mxGeometry relative="1" x="-0.1221" as="geometry">
             <Array as="points">
-              <mxPoint x="-2352.5" y="798.3" />
-              <mxPoint x="-2159.7" y="798.3" />
+              <mxPoint x="-2328.6" y="1007" />
+              <mxPoint x="-2328.6" y="977.3" />
+              <mxPoint x="-2135.1" y="977.3" />
             </Array>
+            <mxPoint x="-2328.59" y="1004.5" as="sourcePoint" />
+            <mxPoint x="-2135.09" y="392.0000000000002" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-324" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="ДатчикУдобрений" vertex="1">
-          <mxGeometry height="83" width="243" x="-2474" y="825.5" as="geometry" />
-        </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-326" parent="-v_oiH6omAK8SZd745sM-324" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="243" y="26" as="geometry" />
-        </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-327" parent="-v_oiH6omAK8SZd745sM-324" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="+ СчитатьПоказание(климат: Микроклимат): double&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="49" width="243" y="34" as="geometry" />
-        </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-328" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=3;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="ИсполнительнаяСистема" vertex="1">
-          <mxGeometry height="177" width="243" x="-2073" y="61" as="geometry" />
+          <mxGeometry height="229" width="274" x="-2076" y="6" as="geometry" />
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-329" parent="-v_oiH6omAK8SZd745sM-328" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="# исправна: bool" vertex="1">
-          <mxGeometry height="26" width="243" y="26" as="geometry" />
+          <mxGeometry height="26" width="274" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-19" parent="-v_oiH6omAK8SZd745sM-328" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="- код: int {readOnly}" vertex="1">
+          <mxGeometry height="26" width="274" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-20" parent="-v_oiH6omAK8SZd745sM-328" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="- название: string {readOnly}" vertex="1">
+          <mxGeometry height="26" width="274" y="78" as="geometry" />
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-330" parent="-v_oiH6omAK8SZd745sM-328" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="243" y="52" as="geometry" />
+          <mxGeometry height="8" width="274" y="104" as="geometry" />
         </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-331" parent="-v_oiH6omAK8SZd745sM-328" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fontStyle=2" value="&lt;font face=&quot;monospace, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;+&amp;nbsp;&lt;/span&gt;&lt;/font&gt;ВыполнитьКоррекцию(объём: double, климат: Микроклимат, ресурсы:РасходныеРесурсы, тариф: Тариф): bool&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="81" width="243" y="60" as="geometry" />
+        <mxCell id="-v_oiH6omAK8SZd745sM-331" parent="-v_oiH6omAK8SZd745sM-328" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;fontStyle=2" value="+ ВыполнитьКоррекцию(интенсивность: double, климат: Микроклимат, ресурсы: РасходныеРесурсы, тариф: Тариф): double&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="81" width="274" y="112" as="geometry" />
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-332" parent="-v_oiH6omAK8SZd745sM-328" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="+ ПроверитьГотовность(): bool {query}" vertex="1">
-          <mxGeometry height="36" width="243" y="141" as="geometry" />
+          <mxGeometry height="36" width="274" y="193" as="geometry" />
+        </mxCell>
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-22" edge="1" parent="1" source="-v_oiH6omAK8SZd745sM-333" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;">
+          <mxGeometry relative="1" x="-0.2702" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1798" y="268" />
+            </Array>
+            <mxPoint x="-1797.92" y="268.33" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-333" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="СистемаПолива" vertex="1">
-          <mxGeometry height="132" width="243" x="-1925" y="293" as="geometry" />
-        </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-334" parent="-v_oiH6omAK8SZd745sM-333" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="- расходВодыЗаЦикл: double" vertex="1">
-          <mxGeometry height="26" width="243" y="26" as="geometry" />
+          <mxGeometry height="106" width="254" x="-1925" y="293" as="geometry" />
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-335" parent="-v_oiH6omAK8SZd745sM-333" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="243" y="52" as="geometry" />
+          <mxGeometry height="8" width="254" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-336" parent="-v_oiH6omAK8SZd745sM-333" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="+ ВыполнитьКоррекцию(объём: double, климат: Микроклимат, ресурсы: РасходныеРесурсы, тариф: Тариф):&amp;nbsp;double&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="72" width="243" y="60" as="geometry" />
+        <mxCell id="-v_oiH6omAK8SZd745sM-336" parent="-v_oiH6omAK8SZd745sM-333" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="&lt;div&gt;+ ВыполнитьКоррекцию(интенсивность: double, климат: Микроклимат, ресурсы: РасходныеРесурсы, тариф: Тариф): double&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="254" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-23" edge="1" parent="1" source="-v_oiH6omAK8SZd745sM-337" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;">
+          <mxGeometry relative="1" x="-0.1882" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1797" y="450" />
+            </Array>
+            <mxPoint x="-1798.17" y="450.39" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-337" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="СистемаОбогрева" vertex="1">
-          <mxGeometry height="130" width="243" x="-1925" y="475" as="geometry" />
-        </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-338" parent="-v_oiH6omAK8SZd745sM-337" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="- шагНагрева: double" vertex="1">
-          <mxGeometry height="26" width="243" y="26" as="geometry" />
+          <mxGeometry height="104" width="255" x="-1925" y="475" as="geometry" />
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-339" parent="-v_oiH6omAK8SZd745sM-337" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="243" y="52" as="geometry" />
+          <mxGeometry height="8" width="255" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-340" parent="-v_oiH6omAK8SZd745sM-337" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="+ ВыполнитьКоррекцию(объём: double, климат: Микроклимат, ресурсы: РасходныеРесурсы, тариф: Тариф):&amp;nbsp;double&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="70" width="243" y="60" as="geometry" />
+        <mxCell id="-v_oiH6omAK8SZd745sM-340" parent="-v_oiH6omAK8SZd745sM-337" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="&lt;div&gt;+ ВыполнитьКоррекцию(интенсивность: double, климат: Микроклимат, ресурсы: РасходныеРесурсы, тариф: Тариф): double&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="255" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-25" edge="1" parent="1" source="-v_oiH6omAK8SZd745sM-341" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-1798" y="809" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-341" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="СистемаОхлаждения" vertex="1">
-          <mxGeometry height="136" width="243" x="-1925" y="833" as="geometry" />
-        </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-342" parent="-v_oiH6omAK8SZd745sM-341" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="- шагОхлаждения: double" vertex="1">
-          <mxGeometry height="26" width="243" y="26" as="geometry" />
+          <mxGeometry height="110" width="254" x="-1925" y="833" as="geometry" />
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-343" parent="-v_oiH6omAK8SZd745sM-341" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="243" y="52" as="geometry" />
+          <mxGeometry height="8" width="254" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-344" parent="-v_oiH6omAK8SZd745sM-341" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="+ ВыполнитьКоррекцию(объём: double, климат: Микроклимат, ресурсы: РасходныеРесурсы, тариф: Тариф):&amp;nbsp;double&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="76" width="243" y="60" as="geometry" />
+        <mxCell id="-v_oiH6omAK8SZd745sM-344" parent="-v_oiH6omAK8SZd745sM-341" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="&lt;div&gt;+ ВыполнитьКоррекцию(интенсивность: double, климат: Микроклимат, ресурсы: РасходныеРесурсы, тариф: Тариф): double&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="76" width="254" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-24" edge="1" parent="1" source="-v_oiH6omAK8SZd745sM-345" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1798" y="628" />
+            </Array>
+            <mxPoint x="-1798.59" y="627.56" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-345" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="СистемаУдобрения" vertex="1">
-          <mxGeometry height="134" width="243" x="-1925" y="652" as="geometry" />
-        </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-346" parent="-v_oiH6omAK8SZd745sM-345" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="-расходУдобрений: double" vertex="1">
-          <mxGeometry height="26" width="243" y="26" as="geometry" />
+          <mxGeometry height="108" width="254" x="-1925" y="652" as="geometry" />
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-347" parent="-v_oiH6omAK8SZd745sM-345" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="243" y="52" as="geometry" />
+          <mxGeometry height="8" width="254" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-348" parent="-v_oiH6omAK8SZd745sM-345" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="+ ВыполнитьКоррекцию(объём: double, климат: Микроклимат, ресурсы: РасходныеРесурсы, тариф: Тариф):&amp;nbsp;double&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="74" width="243" y="60" as="geometry" />
+        <mxCell id="-v_oiH6omAK8SZd745sM-348" parent="-v_oiH6omAK8SZd745sM-345" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="&lt;div&gt;+ ВыполнитьКоррекцию(интенсивность: double, климат: Микроклимат, ресурсы: РасходныеРесурсы, тариф: Тариф): double&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="74" width="254" y="34" as="geometry" />
         </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-349" edge="1" parent="1" source="-v_oiH6omAK8SZd745sM-350" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=0;endSize=7;curved=0;" target="-v_oiH6omAK8SZd745sM-328">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="-v_oiH6omAK8SZd745sM-349" edge="1" parent="1" source="-v_oiH6omAK8SZd745sM-350" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=0;endSize=7;curved=0;entryX=0.232;entryY=0.97;entryDx=0;entryDy=0;entryPerimeter=0;" target="-v_oiH6omAK8SZd745sM-332">
+          <mxGeometry relative="1" x="0.0043" as="geometry">
             <Array as="points">
               <mxPoint x="-1803.5" y="994.1" />
               <mxPoint x="-2012.2" y="994.1" />
+              <mxPoint x="-2012.2" y="254.2" />
             </Array>
+            <mxPoint x="-1988.36" y="254.2" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-350" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="СистемаОсвещения" vertex="1">
-          <mxGeometry height="135" width="243" x="-1925" y="1015" as="geometry" />
-        </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-351" parent="-v_oiH6omAK8SZd745sM-350" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="- шагОсвещения: double" vertex="1">
-          <mxGeometry height="26" width="243" y="26" as="geometry" />
+          <mxGeometry height="109" width="255" x="-1925" y="1015" as="geometry" />
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-352" parent="-v_oiH6omAK8SZd745sM-350" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="243" y="52" as="geometry" />
+          <mxGeometry height="8" width="255" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="-v_oiH6omAK8SZd745sM-353" parent="-v_oiH6omAK8SZd745sM-350" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="+ ВыполнитьКоррекцию(объём: double, климат: Микроклимат, ресурсы: РасходныеРесурсы, тариф: Тариф):&amp;nbsp;double&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="75" width="243" y="60" as="geometry" />
+        <mxCell id="-v_oiH6omAK8SZd745sM-353" parent="-v_oiH6omAK8SZd745sM-350" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="&lt;div&gt;+ ВыполнитьКоррекцию(интенсивность: double, климат: Микроклимат, ресурсы: РасходныеРесурсы, тариф: Тариф): double&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="75" width="255" y="34" as="geometry" />
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-354" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=7;" value="">
           <mxGeometry height="50" relative="1" width="50" x="-0.2204" as="geometry">
-            <mxPoint x="-2360.09" y="611.1" as="sourcePoint" />
-            <mxPoint x="-2160" y="611.1" as="targetPoint" />
+            <mxPoint x="-2336.1800000000003" y="790.1" as="sourcePoint" />
+            <mxPoint x="-2136.09" y="790.1" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-355" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-2359.91" y="466.5" as="sourcePoint" />
-            <mxPoint x="-2360.3782080924852" y="434.91040462427736" as="targetPoint" />
+            <mxPoint x="-2333.91" y="601.9" as="sourcePoint" />
+            <mxPoint x="-2334.3782080924852" y="570.3104046242773" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-356" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=7;" value="">
           <mxGeometry height="50" relative="1" width="50" x="-0.2204" as="geometry">
-            <mxPoint x="-2361" y="434.6" as="sourcePoint" />
-            <mxPoint x="-2160.91" y="434.6" as="targetPoint" />
+            <mxPoint x="-2335" y="570" as="sourcePoint" />
+            <mxPoint x="-2134.91" y="570" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-357" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-2357.91" y="304.5" as="sourcePoint" />
-            <mxPoint x="-2358.3782080924852" y="272.91040462427736" as="targetPoint" />
+            <mxPoint x="-2334" y="418.25" as="sourcePoint" />
+            <mxPoint x="-2334.4682080924854" y="386.66040462427736" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-358" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=7;" value="">
           <mxGeometry height="50" relative="1" width="50" x="-0.2204" as="geometry">
-            <mxPoint x="-2359" y="272.6" as="sourcePoint" />
-            <mxPoint x="-2158.91" y="272.6" as="targetPoint" />
+            <mxPoint x="-2335.09" y="386.35" as="sourcePoint" />
+            <mxPoint x="-2135" y="386.35" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-359" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=7;" value="">
-          <mxGeometry height="50" relative="1" width="50" x="-0.2548" as="geometry">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2727" as="geometry">
             <mxPoint x="-2012" y="809" as="sourcePoint" />
-            <mxPoint x="-1802.66" y="808.62" as="targetPoint" />
+            <mxPoint x="-1797.5" y="808.62" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-360" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=7;" value="">
-          <mxGeometry height="50" relative="1" width="50" x="-0.2548" as="geometry">
+          <mxGeometry height="50" relative="1" width="50" x="-0.271" as="geometry">
             <mxPoint x="-2012" y="628" as="sourcePoint" />
-            <mxPoint x="-1802.66" y="627.62" as="targetPoint" />
+            <mxPoint x="-1798.02" y="627.62" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-361" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=7;" value="">
-          <mxGeometry height="50" relative="1" width="50" x="-0.2548" as="geometry">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2733" as="geometry">
             <mxPoint x="-2012" y="451" as="sourcePoint" />
-            <mxPoint x="-1802.66" y="450.62" as="targetPoint" />
+            <mxPoint x="-1797.33" y="450.62" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="-v_oiH6omAK8SZd745sM-362" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=7;" value="">
-          <mxGeometry height="50" relative="1" width="50" x="-0.2548" as="geometry">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2768" as="geometry">
             <mxPoint x="-2013" y="269" as="sourcePoint" />
-            <mxPoint x="-1803.66" y="268.62" as="targetPoint" />
+            <mxPoint x="-1797.29" y="268.62" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="N5-YaHMjlvpLBB1JXPBa-3" edge="1" parent="1" source="N5-YaHMjlvpLBB1JXPBa-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=diamondThin;endFill=1;endSize=7;" target="-v_oiH6omAK8SZd745sM-106">
@@ -667,6 +690,30 @@
         </mxCell>
         <mxCell id="N5-YaHMjlvpLBB1JXPBa-47" parent="N5-YaHMjlvpLBB1JXPBa-43" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="+ ПолучитьНазваниеРежима(): string&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="36" width="299" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-11" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="ДатчикВлажности" vertex="1">
+          <mxGeometry height="132" width="243" x="-2456" y="821" as="geometry" />
+        </mxCell>
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-12" parent="pCvSi2Xtc0-uBFklCtuR-11" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="243" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-13" parent="pCvSi2Xtc0-uBFklCtuR-11" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="# СчитатьСыроеЗначение(климат: Микроклимат): double&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="49" width="243" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-14" parent="pCvSi2Xtc0-uBFklCtuR-11" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="# ОбновитьПараметрКлимата(климат: Микроклимат, значение: double): void&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="49" width="243" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-15" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="ДатчикУдобрений" vertex="1">
+          <mxGeometry height="132" width="243" x="-2449" y="1007" as="geometry" />
+        </mxCell>
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-16" parent="pCvSi2Xtc0-uBFklCtuR-15" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="243" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-17" parent="pCvSi2Xtc0-uBFklCtuR-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="# СчитатьСыроеЗначение(климат: Микроклимат): double&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="49" width="243" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="pCvSi2Xtc0-uBFklCtuR-18" parent="pCvSi2Xtc0-uBFklCtuR-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="# ОбновитьПараметрКлимата(климат: Микроклимат, значение: double): void&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;&lt;div tabindex=&quot;0&quot; aria-hidden=&quot;true&quot; style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; margin: -1px; border-bottom: 0px rgb(232, 234, 242);&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="49" width="243" y="83" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
